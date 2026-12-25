@@ -1,12 +1,6 @@
 # Lardisk
 
-A Discord-inspired experience built from scratch by po
-
-"HTML" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"Status" (https://img.shields.io/badge/Status-In%20Development-5865F2?style=for-the-badge)
-
+A Discord-template built from scratch by po
 About Lardisk
 
 Hey everyone! I'm po and Lardisk is a personal project I've been working on to recreate the look and feel of Discord using HTML, CSS and JavaScript
